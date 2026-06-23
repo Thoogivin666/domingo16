@@ -1,0 +1,16 @@
+claves.env
+.env
+*.env
+__pycache__/
+*.pyc
+data/
+outputs/
+charts/
+*.csv
+*.html
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
